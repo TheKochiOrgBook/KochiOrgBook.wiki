@@ -13,7 +13,7 @@ It provides a front-end website for users to search for registered entities.
 
 **Learning Objectives**
 
-The participants learn how to build an enterprise wallet and how to host it.
+The participants learn how to build an organisational wallet and how to host it.
 
 **Expected Outcome**
 
