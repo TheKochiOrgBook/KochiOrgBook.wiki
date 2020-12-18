@@ -5,7 +5,7 @@
 
 **Description**
 
-KochiOrgBook is an enterprise wallet for the city of Kochi. It is an implementation of Verifiable Credential Registry (VCR). It holds the verifiable credentials about registered entities (organisations) under a particular jurisdiction. 
+KochiOrgBook is an association/organisational wallet for the city of Kochi. It holds the verifiable credentials about registered entities (organisations) under a particular jurisdiction. It is a Web Application hosted on the Community Cloud for the City of Kochi.
 
 **Additional Information**
 
@@ -17,7 +17,7 @@ The participants learn how to build an enterprise wallet and how to host it.
 
 **Expected Outcome**
 
-An instance of VCR for the city of Kochi. This wallet should contain the VCs of all the registered entities and a normal user should be able to access it using a front-end.
+This wallet should contain the VCs of all the registered entities and a normal user should be able to access it using a front-end.
 
 **Skill Required**
 
