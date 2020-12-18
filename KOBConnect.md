@@ -31,3 +31,7 @@ TBD
 **Reference Project**
 
 [Trinsic wallet application](https://trinsic.id/)
+
+[Do take a look](https://trinsic.id/ssi-wallets-3-decisions/)
+
+[Connect.me wallet application](https://connect.me/)
