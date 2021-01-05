@@ -27,6 +27,6 @@ Git, GitHub, Python, Django, HTML5, Docker, Docker-compose.
 
 **Reference Project**
 
-[GitHub Repo for BCGOV's Email verification service](hhttps://github.com/bcgov/indy-email-verification)
+[GitHub Repo for BCGOV's Email verification service](https://github.com/bcgov/indy-email-verification)
 
 [Demo](https://vonx.io/how_to/confbook)
