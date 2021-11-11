@@ -27,7 +27,9 @@ KOBPIU network consists of multiple, distributed nodes located around the jurisd
 
 ## What is a KOB VON ( Verifiable Organizations Network)
 
+KOBVON is the project which focuses on building and maintaining a verifiable network of organizations/association within the jurisdiction. The goal with the KOBVON project is to enable organizations and, the people running those organizations, to conduct business online in a trusted manner. 
 
+The KOBVON project is particularly focused on bootstrapping the trust attribute of the SSI approach for organizational entities. We aim to create a trusted digital network of verifiable data about organizations, which is connected throughout the jurisdiction, interoperable, secure, and easy to join.
 
 ## How Beckn protocol can be leveraged to discover and establish connection between entities on KOB VON (ToIP Layer 2)
 
